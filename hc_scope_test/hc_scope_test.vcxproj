@@ -140,6 +140,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="hc_scope_test.cpp" />
+    <ClCompile Include="Scope.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scope.h" />
+    <ClInclude Include="ScopeTypes.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

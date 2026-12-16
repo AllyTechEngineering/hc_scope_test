@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="hc_scope_test/hc_scope_test.vcxproj" />
+  <Project Path="hc_scope_test/hc_scope_test.vcxproj" Id="058412f4-7082-4437-80bb-406dbbdd94b3" />
 </Solution>
